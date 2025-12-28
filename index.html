@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- Estilos TailwindCSS -->
+    <link rel="stylesheet" href="src/assets/styles/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sueños valenti</title>
+  </head>
+  <body
+    class="relative flex flex-col min-h-screen bg-neutral-900 text-neutral-100"
+  >
+    <img
+      src="https://www.transparenttextures.com/patterns/diagmonds.png"
+      alt="background"
+      class="fixed top-0 right-0 w-full h-screen -z-1"
+    />
+
+    <header class="fixed w-full backdrop-blur-xs">
+      <!-- navbar -->
+      <nav class="flex items-center justify-between px-4 py-2 sm:p-5">
+        <!-- Logo -->
+        <div class="text-3xl font-bold font-pinyon">
+          <i class="fa-solid fa-moon"></i>
+          Sueños <span class="text-sky-400">Valenti</span>
+        </div>
+
+        <!-- Links desktop -->
+        <ul
+          id="mobile-menu"
+          class="fixed top-16 right-0 w-full h-[calc(100vh-4rem)] flex flex-col justify-center gap-20 md:gap-4 items-center px-6 py-10 bg-neutral-900 transform translate-x-full transition-all duration-300 ease-in-out md:px-4 text-xl md:text-base md:py-1 md:static md:h-auto md:w-auto md:flex md:flex-row md:translate-x-0 md:bg-transparent"
+        >
+          <li
+            class="flex items-center justify-center px-3 py-1 transition-all duration-300 ease-in-out max-w-70 min-w-25 hover:text-sky-400"
+          >
+            <a href="/" class="flex items-center gap-2 font-bold">
+              <i class="fa-solid fa-house"></i>
+              Inicio
+            </a>
+          </li>
+
+          <li
+            class="flex items-center justify-center px-3 py-1 transition-all duration-300 ease-in-out max-w-70 min-w-25 hover:text-sky-400"
+          >
+            <a href="/sessions" class="flex items-center gap-2 font-bold">
+              <i class="fa-solid fa-bed"></i>
+              Sesiones
+            </a>
+          </li>
+
+          <li
+            class="flex items-center gap-2 justify-center px-3 py-1 transition-all duration-300 ease-in-out bg-sky-400 rounded-xl text-sky-950 hover:bg-sky-500 hover:-translate-y-0.5"
+          >
+            <a href="/cart" class="flex items-center gap-2 font-bold">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Carrito
+            </a>
+          </li>
+        </ul>
+
+        <!-- Botón mobile -->
+        <div class="block md:hidden">
+          <i id="menu-btn" class="text-xl cursor-pointer fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <main id="app" class="flex-1"></main>
+
+    <footer
+      class="flex flex-col items-center justify-center p-4 text-neutral-400"
+    >
+      <div class="text-xl font-bold font-pinyon">
+        <i class="fa-solid fa-moon"></i>
+        Sueños <span>Valenti</span>
+      </div>
+
+      <p class="text-sm text-center text-neutral-500">
+        © 2025 Sueños Valenti. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nombre": "Viaje al Ser Interno",
+    "descripcion": "Sesión guiada de introspección profunda para conectar con tu esencia y desbloquear emociones dormidas.",
+    "precio": 105,
+    "icono": "fa-solid fa-moon"
+  },
+  {
+    "id": 2,
+    "nombre": "Meditación del Despertar",
+    "descripcion": "Experiencia suave de relajación consciente orientada a iniciar procesos de cambio personal y claridad mental.",
+    "precio": 145,
+    "icono": "fa-solid fa-sun"
+  },
+  {
+    "id": 3,
+    "nombre": "Conexión SupraConsciente",
+    "descripcion": "Exploración avanzada de estados elevados de consciencia mediante visualización y respiración guiada.",
+    "precio": 205,
+    "icono": "fa-solid fa-brain"
+  },
+  {
+    "id": 4,
+    "nombre": "Sueño Astral Reparador",
+    "descripcion": "Sesión nocturna diseñada para liberar tensiones físicas y mentales, favoreciendo un descanso profundo.",
+    "precio": 95,
+    "icono": "fa-solid fa-bed"
+  },
+  {
+    "id": 5,
+    "nombre": "Alquimia Onírica",
+    "descripcion": "Trabajo simbólico con imágenes oníricas para transformar bloqueos internos en energía creativa.",
+    "precio": 175,
+    "icono": "fa-solid fa-wand-magic-sparkles"
+  },
+  {
+    "id": 6,
+    "nombre": "Luz del Umbral",
+    "descripcion": "Sesión de transición consciente para cerrar ciclos, integrar aprendizajes y abrir nuevas etapas vitales.",
+    "precio": 160,
+    "icono": "fa-solid fa-star"
+  }
+]
